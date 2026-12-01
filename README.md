@@ -1,6 +1,12 @@
 # 🧬 Привет, я Digiron2303
 
 > **"От сырого HTML до структурированных данных. Эволюция парсинга начинается здесь."**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Web Scraping](https://img.shields.io/badge/Web%20Scraping-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)
+![API](https://img.shields.io/badge/API-005571?style=for-the-badge&logo=json&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=android&logoColor=white)
+
 
 Я специализируюсь на извлечении ценных данных из интернета и превращении их в чистые, готовые к использованию активы (CSV, Excel, JSON). Мой подход — это не просто «сбор текста», это **инженерия данных**.
 
